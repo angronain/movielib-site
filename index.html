@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Movielib: your DVD and Blu-ray shelf</title>
 <meta name="description" content="Movielib is an Android app that keeps your DVD and Blu-ray collection on shelves that look like shelves.">
+<meta property="og:title" content="Movielib: your DVD and Blu-ray shelf">
+<meta property="og:description" content="Scan the cases, see them on shelves, and find tonight's film.">
+<meta property="og:image" content="https://angronain.github.io/movielib-site/share.jpg">
+<meta property="og:url" content="https://angronain.github.io/movielib-site/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -17,15 +23,68 @@
 <p class="lead">Movielib is an Android app that keeps your DVD, Blu-ray and 4K collection on your phone. Scan the cases, see them on shelves, and find tonight's film.</p>
 <p class="lead">Coming to Google Play.</p>
 </div>
-<img src="shelves.jpg" alt="The shelves in Movielib, with the spines of films side by side" width="1080" height="1920">
+<figure class="film">
+<video id="film" class="phone" src="box.mp4" poster="box-film.jpg" width="720" height="1280" muted loop playsinline preload="metadata" aria-label="A box set turns, its ten sleeves come out, then the discs, and all of it stands together"></video>
+<button id="play" type="button">Play</button>
+</figure>
 </section>
-<section class="grid">
-<div class="card"><h3>Scan</h3><p>Point the camera at a barcode and the film is added, with its cover, director, cast and rating. Titles and whole shelves can be read from a photo.</p></div>
-<div class="card"><h3>Your real shelves</h3><p>Browse spines with artwork, pull a case out and turn it around. Films can stand in the same order as at home.</p></div>
-<div class="card"><h3>In a shop</h3><p>Scan a disc before you buy it, and see whether you have it already and in which quality.</p></div>
-<div class="card"><h3>Tonight</h3><p>Let the app pick from what you own and have not seen yet.</p></div>
-<div class="card"><h3>Stats</h3><p>See your collection by decade, genre, country, director and actor, and look back on every year.</p></div>
+<section class="row">
+<div>
+<h2>Shelves that look like yours</h2>
+<p>Every film stands there with its spine. Pull a case out, turn it around and see its disc slide out.</p>
+<p>Arrange them by genre, by place, by your own categories, or let the app do it. Photograph your real shelves, and the cases stand in the same order as at home.</p>
+</div>
+<img class="phone" src="shelves.jpg" alt="The shelves in Movielib, with the spines of films side by side" width="800" height="1640" loading="lazy">
+</section>
+<section class="row">
+<div>
+<h2>Add one film or a whole shelf</h2>
+<p>Point the camera at a barcode and the film is added, with its cover, director, cast and rating. No barcode? Read the title from the case, any way up, or type what you remember of it.</p>
+<p>Or film along the shelf. Movielib reads the spines, and you check the list before anything is added. A box with ten films counts as one case and ten films.</p>
+</div>
+<img class="phone" src="scan.jpg" alt="Scanning barcodes, with the films that were added below" width="800" height="1640" loading="lazy">
+</section>
+<section class="row">
+<div>
+<h2>Special editions get their due</h2>
+<p>Photograph the front, spine, back and discs, and the case looks the way it does at home. Movielib finds the edges by itself, gives all sides the same colours, and takes reflections off when you film the case. Foil catches the light when it turns.</p>
+<p>Steelbooks slide out of their box, every sleeve of a set can be taken out, and art prints, cards and books have their place too. Then watch it all unpack in a short film that you can share.</p>
+</div>
+<img class="phone" src="box.jpg" alt="A box set opened in 3D, with ten sleeves that can be taken out" width="800" height="1640" loading="lazy">
+</section>
+<section class="row">
+<div>
+<h2>No more buying it twice</h2>
+<p>Scan a disc in the shop before you pay. Movielib says whether you have it already, in which quality, and whether the one in your hand is better.</p>
+</div>
+<img class="phone" src="shop.jpg" alt="A film checked in a shop: you have it on DVD, and this one in 4K is better" width="800" height="1640" loading="lazy">
+</section>
+<section class="row">
+<div>
+<h2>What to watch tonight</h2>
+<p>Get one good answer, from what you own and have not seen yet. Filter by length, genre and rating, or ask for another.</p>
+<p>Plan a film for a day, and it waits in front of your shelves that evening. Two widgets bring ideas to the home screen.</p>
+</div>
+<img class="phone" src="picks.jpg" alt="A film picked for tonight, with more lined up after it" width="800" height="1640" loading="lazy">
+</section>
+<section class="row">
+<div>
+<h2>Your collection in numbers</h2>
+<p>See it by decade, genre, country, director and actor, find out how many days it would take to watch it all, and which film has waited the longest.</p>
+<p>At the end of the year, look back on everything that came home.</p>
+</div>
+<img class="phone" src="year.jpg" alt="The find of the year, from the look back on a year" width="800" height="1640" loading="lazy">
+</section>
+<section class="more">
+<h2>And the rest</h2>
+<div class="grid">
+<div class="card"><h3>Lent and borrowed</h3><p>Write down who has your film, or whose film you have, and until when. Movielib reminds you on the day.</p></div>
+<div class="card"><h3>Share your shelves</h3><p>As a picture, or as a short video of your best films or of everything you own.</p></div>
+<div class="card"><h3>Letterboxd</h3><p>Link your public profile or import your export, and what you logged is marked as watched, with your rating. Your collection can go there as a list.</p></div>
+<div class="card"><h3>Excel and backups</h3><p>Save the collection to a file whenever you like, edit it as a spreadsheet and bring it back.</p></div>
+<div class="card"><h3>All your devices</h3><p>Sign in with Google if you want them to show the same shelves. This is optional.</p></div>
 <div class="card"><h3>Yours</h3><p>No advertising, and no account needed. Your collection stays on your phone, unless you choose to sync it.</p></div>
+</div>
 </section>
 <section class="text">
 <h2>Why Movielib can ask for Google Drive</h2>
@@ -33,8 +92,17 @@
 </section>
 </main>
 <footer>
+<p class="note">The films in the pictures are invented.</p>
 <nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="https://github.com/angronain/movielib-site/issues">Contact</a></nav>
 This product uses the TMDB API but is not endorsed or certified by TMDB. Movielib is not connected with Google, Letterboxd or UPCitemdb.
 </footer>
+<script>
+const film = document.getElementById('film'), play = document.getElementById('play');
+const say = () => { play.textContent = film.paused ? 'Play' : 'Pause'; };
+film.addEventListener('play', say);
+film.addEventListener('pause', say);
+play.addEventListener('click', () => film.paused ? film.play() : film.pause());
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) film.play().catch(say);
+</script>
 </body>
 </html>
